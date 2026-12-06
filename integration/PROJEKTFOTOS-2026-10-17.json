@@ -1,0 +1,83 @@
+{
+  "received_on": "2026-10-17",
+  "note": "Lieferdatum der Fotos, keine Aussage zum Abschlussdatum der Projekte. Bilddateien unverändert übernommen.",
+  "photos": [
+    {
+      "uploaded_name": "PHOTO-2026-10-17-13-50-53.jpg",
+      "website_path": "assets/images/projekt-2026-10-gaeste-wc.jpg",
+      "alt": "Gäste-WC mit Wand-WC, Waschtisch und ovalem Spiegel",
+      "width": 1200,
+      "height": 1600,
+      "bytes": 91600,
+      "sha256": "9b82ea7da57f57d064b511b2b984bbe5aea6330c6a15dccae2e7c03917d83d1a"
+    },
+    {
+      "uploaded_name": "PHOTO-2026-10-17-13-51-18.jpg",
+      "website_path": "assets/images/projekt-2026-10-bad-badewanne.jpg",
+      "alt": "Badezimmer mit eingebauter Badewanne, Wand-WC und grauen Fliesen",
+      "width": 1200,
+      "height": 1600,
+      "bytes": 94809,
+      "sha256": "58db12f53605a7c48e243d847ab30b56c5bcfd0b2aaf4e0f3ff1af8cf2189bda"
+    },
+    {
+      "uploaded_name": "PHOTO-2026-10-17-13-52-06.jpg",
+      "website_path": "assets/images/projekt-2026-10-waermepumpe.jpg",
+      "alt": "Außeneinheit einer Wärmepumpe vor einer verputzten Hauswand",
+      "width": 1200,
+      "height": 1600,
+      "bytes": 324513,
+      "sha256": "81b7eb33f804890082fa034b5494885c03d8f10350e5d10e0a4c3271781c3737"
+    },
+    {
+      "uploaded_name": "PHOTO-2026-10-17-13-54-47.jpg",
+      "website_path": "assets/images/projekt-2026-10-heizungsanlage.jpg",
+      "alt": "Vaillant-Heizungsanlage mit angeschlossenen Rohrleitungen im Heizraum",
+      "width": 1200,
+      "height": 1600,
+      "bytes": 178680,
+      "sha256": "1e26e6a6007176202cd801d738c77da008b2a47ca041887cc904d4a75e8a5fa7"
+    },
+    {
+      "uploaded_name": "PHOTO-2026-10-17-13-53-23.jpg",
+      "website_path": "assets/images/projekt-2026-10-enthaertungsanlage-01.jpg",
+      "alt": "Enthärtungsanlage mit Wasserfilter und angeschlossenen Wasserleitungen",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 186580,
+      "sha256": "77bc281bb5774d1cbf5ebe09cae78c3d795c56ffb6c2a2041b00ebb5403dee58"
+    },
+    {
+      "uploaded_name": "PHOTO-2026-10-17-13-54-32.jpg",
+      "website_path": "assets/images/projekt-2026-10-enthaertungsanlage-02.jpg",
+      "alt": "Enthärtungsanlage neben Wasserzähler und Filter im Keller",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 139352,
+      "sha256": "1e7b41be79378c82f982e507e1032a7644934273ea5e74d84432801e5ea6a773"
+    },
+    {
+      "uploaded_name": "PHOTO-2026-10-17-14-08-39.jpg",
+      "website_path": "assets/images/projekt-2026-10-fussbodenheizung-01.jpg",
+      "alt": "Neu verlegte Fußbodenheizung vor einer großen Terrassentür",
+      "width": 898,
+      "height": 1600,
+      "bytes": 242991,
+      "sha256": "3b53ce98c6d5a75009594f4387ec5d8fb116b7ab00b99fb438e6d2596b744d58"
+    },
+    {
+      "uploaded_name": "image(7).png",
+      "website_path": "assets/images/projekt-2026-10-fussbodenheizung-02.png",
+      "alt": "Verlegte Heizkreise einer Fußbodenheizung in einem Raum während der Sanierung",
+      "width": 1320,
+      "height": 1200,
+      "bytes": 2208875,
+      "sha256": "2be10d66601ceb61f5945aa39a367534063d94b1086ee29b404c60acc635149b"
+    }
+  ],
+  "replaced_assets": [
+    "assets/images/thermofis-asset-26-3047ae4dd340.jpg",
+    "assets/images/thermofis-asset-27-fb781577da6c.jpg",
+    "assets/images/thermofis-asset-28-cc514007a250.jpg"
+  ]
+}

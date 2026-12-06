@@ -1,9 +1,60 @@
-THERMOFIS – Revision 11 – vollständige Mehrseitenvorschau
+THERMOFIS – Redesign – 06.12.2026
 
-Diesen ZIP-Inhalt vollständig entpacken. index.html im Browser öffnen.
-Alle 21 Seiten sind echte Dateien und über normale Links verbunden.
-Die Unterseitenordner und assets müssen neben index.html bleiben.
+Neues Design für alle 15 Seiten. Texte, Zahlen, Rezensionen und Förderangaben sind unverändert.
+Vor dem Upload die bisherige Website sichern.
+ZIP-Inhalt direkt in das public_html von thermofis.de entpacken (Dateien überschreiben).
 
-Für Hostinger stattdessen Thermofis-Hostinger-Vorschau.zip verwenden.
-Am Handy die HTTPS-Testadresse verwenden; die Dateivorschau kann Skripte sperren.
-PHP-Förderstatus wird in dieser lokalen Vorschau nicht abgefragt.
+Was neu ist
+- Ein gemeinsames Stylesheet: assets/css/site.css (vorher steckten 55 KB CSS in jeder Seite).
+- Schrift Fira Sans, lokal unter assets/fonts (keine Google-Fonts-Verbindung).
+- Kleines Zusatzskript assets/js/site.js (Menü, Pfeile der Leisten). Keine Drittanbieter.
+- Startseite neu aufgebaut: Aussage oben, darunter Fotoleiste echter Arbeiten, Leistungen in ungleicher
+  Aufteilung mit echten Fotos, Ablauf als Leitung (Rot = warm, Blau = kalt wie im Logo), Galerie mit
+  Vollbild-Ansicht, Telefonnummer groß im Abschluss. Bewusst ohne Effekte, Glas, Schatten und Animationen.
+  Infozeile oben (Meisterbetrieb, Zeiten, Notdienst). Auf dem Handy feste Leiste „Anrufen / Termin anfragen“.
+- Fotos im Kopfbereich tauschen: in index.html nach „hero__strip“ suchen.
+- Unterseiten mit echten Projektfotos im Kopfbereich statt Farbflächen und Platzhalter-Grafiken.
+- Logo als zugeschnittene Datei: assets/images/thermofis-logo.png (Original bleibt für Linkvorschauen).
+
+Bewusst geänderte Texte (nur wo das Redesign sie sonst falsch gemacht hätte)
+- Datenschutz, Abschnitt 7 Schriftarten: beschreibt jetzt die lokal geladene Fira Sans.
+- Impressum: Absatz über KI-Illustrationen auf der Startseite entfernt – dort sind jetzt nur echte Fotos.
+  Der Absatz zu KI-gestützten Texten bleibt.
+- Link „Heizung modernisieren“ (Footer) und „Mehr zur Modernisierung“ (Leistungen) führen jetzt auf
+  /heizung-modernisieren-hanau/ statt auf die Heizungsbau-Seite.
+
+Nicht mehr verwendet und nicht mehr im Paket: thermofis-asset-13 bis -18 (KI-Bilder) und -26 bis -28.
+Liegen sie noch auf dem Server, stören sie nicht; sie können gelöscht werden.
+
+Pflege der Rezensionen: Anleitung in integration/BEWERTUNGEN-PFLEGEN.md gilt weiter
+(reviewsTrack, reviewsCount, reviewsStatus, reviewsStars, reviewsGoogleLink sind unverändert).
+
+Anstehende Termine
+- 31.12.2026: JobPosting-Daten auf /karriere/ laufen ab (validThrough) – verlängern, falls Stellen offen bleiben.
+- 01.01.2027: Jahreszahlen „2026“ prüfen (FAQ-Frage Förderung 2026, „Ausbildung 2026“, Copyright).
+- 17.01.2027: reguläre Pflege (Rezensionen, Fakten).
+- 01.02.2027: KfW 458 ändert sich – Klimageschwindigkeitsbonus 16 % → 12 %,
+  förderfähige Kosten 1. Wohneinheit 28.000 € → 27.250 €. Wärmepumpen-Seite danach anpassen.
+
+--------------------------------------------------------------------------
+Vorheriger Stand:
+
+THERMOFIS – Aktualisierte Originalwebsite – 17.10.2026
+
+Grundlage: public_html (1).zip. Das ursprüngliche Design und alle 15 Seiten bleiben.
+Vor dem Upload die bisherige Website sichern.
+ZIP-Inhalt direkt in das public_html der richtigen Domain entpacken.
+index.html, assets und die Unterseitenordner müssen direkt darin liegen.
+
+Echte gelieferte Google-Rezensionen stehen bereits auf der Startseite.
+Bewertungen und Website-Inhalte werden alle drei Monate manuell gepflegt.
+Die Bewertungsanzeige benötigt weder eine Google-API noch Zugangsdaten.
+Pflegeanleitung: integration/BEWERTUNGEN-PFLEGEN.md (lokal aus dieser ZIP öffnen).
+Inhaltsänderungen und Quellen: integration/INHALTE-PRUEFEN.md.
+Der Ordner integration ist über HTTP gesperrt und enthält interne Pflegehinweise.
+Falls eine frühere ZIP hochgeladen wurde: alte API-Dateien gemäß Pflegeanleitung entfernen.
+
+Die Galerie enthält 15 Fotos, darunter acht neue Aufnahmen vom 17.10.2026.
+Sechs stehen am Anfang; zwei ersetzen die drei bisherigen Fußbodenheizungsfotos.
+Darstellung auf Handy/Computer und Links vor Livebetrieb auf einer Testadresse prüfen.
+Nichts wurde bereits veröffentlicht. Nächste reguläre Pflege: 17.01.2027.

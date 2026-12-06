@@ -100,7 +100,6 @@
   }
 
   function init() {
-    if (!document.querySelector(".map-block, .areas__map")) return;
     // Alle vorhandenen Map-Blöcke: iframe-Quelle merken, iframe erstmal entfernen
     document.querySelectorAll(".map-block, .areas__map").forEach(function (block) {
       var iframe = block.querySelector("iframe");
