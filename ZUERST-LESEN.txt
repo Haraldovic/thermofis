@@ -1,6 +1,7 @@
 THERMOFIS – Redesign – 06.12.2026
 
-Neues Design für alle 15 Seiten. Texte, Zahlen, Rezensionen und Förderangaben sind unverändert.
+Neues Design für alle 15 Seiten. Texte, Zahlen und Förderangaben sind unverändert.
+Rezensionen: 5 neue übernommen (Abgleich 06.12.2026, siehe unten).
 Vor dem Upload die bisherige Website sichern.
 ZIP-Inhalt direkt in das public_html von thermofis.de entpacken (Dateien überschreiben).
 
@@ -22,15 +23,26 @@ Bewusst geänderte Texte (nur wo das Redesign sie sonst falsch gemacht hätte)
   Der Absatz zu KI-gestützten Texten bleibt.
 - Link „Heizung modernisieren“ (Footer) und „Mehr zur Modernisierung“ (Leistungen) führen jetzt auf
   /heizung-modernisieren-hanau/ statt auf die Heizungsbau-Seite.
+- Karriere: Gehaltsangabe in beiden Stellenkarten + Google-Daten (baseSalary), educationRequirements
+  als feste Kategorie, Laufzeit bis 30.06.2027 (Search-Console-Warnungen).
 
 Nicht mehr verwendet und nicht mehr im Paket: thermofis-asset-13 bis -18 (KI-Bilder) und -26 bis -28.
 Liegen sie noch auf dem Server, stören sie nicht; sie können gelöscht werden.
 
 Pflege der Rezensionen: Anleitung in integration/BEWERTUNGEN-PFLEGEN.md gilt weiter
-(reviewsTrack, reviewsCount, reviewsStatus, reviewsStars, reviewsGoogleLink sind unverändert).
+(reviewsTrack, reviewsCount, reviewsStatus, reviewsStars, reviewsGoogleLink haben dieselben IDs).
+
+Rezensionen – Abgleich 06.12.2026 (Quelle: Google-Unternehmensprofil, Liste „Alle“, von Harun kopiert)
+- Alle 13 bisherigen Rezensionen unverändert auf Google vorhanden, Texte identisch.
+- Neu (wortgleich, alle 5/5): 62 g.v, Emma Koch, Astrid Dede (Auszug), Fatlum Dervishi, Vecih Altun.
+  Eingefügt vor den Karten ohne Text (K.Z, Valdrin Shabani); Mario zuerst, Harun zuletzt.
+- reviewsCount 13 → 18, reviewsStatus „Stand 06.12.2026“,
+  reviewsGoogleLink → bestätigter Teilen-Link https://share.google/fqZyDHqovycRotDBQ
+- Astrid Dede ist auf Google gekürzt („Mehr“) – beim nächsten Abgleich vollen Text nachtragen.
 
 Anstehende Termine
-- 31.12.2026: JobPosting-Daten auf /karriere/ laufen ab (validThrough) – verlängern, falls Stellen offen bleiben.
+- 30.06.2027: JobPosting-Daten auf /karriere/ laufen ab (validThrough) – verlängern, falls Stellen offen bleiben,
+  sonst Stelle + JSON-LD entfernen. Gehälter (20–23 €/h, Azubi 1.008–1.266 €/Monat) bei neuem SHK-Tarif Hessen prüfen.
 - 01.01.2027: Jahreszahlen „2026“ prüfen (FAQ-Frage Förderung 2026, „Ausbildung 2026“, Copyright).
 - 17.01.2027: reguläre Pflege (Rezensionen, Fakten).
 - 01.02.2027: KfW 458 ändert sich – Klimageschwindigkeitsbonus 16 % → 12 %,

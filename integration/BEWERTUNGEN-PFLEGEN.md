@@ -6,7 +6,7 @@ Vereinbarung vom 17.10.2026: Harun pflegt die Google-Bewertungen und prüft die 
 
 Nächster regulärer Termin: **17.01.2027**, danach jeweils drei Monate später. Bei jeder Pflege neue Rezensionen ergänzen und die bestehenden Angaben überprüfen. Bekannte wesentliche Änderungen zeitnah berücksichtigen. Eine automatische Erinnerung wurde nicht eingerichtet.
 
-Die Website zeigt aktuell 13 vom Auftraggeber übermittelte Google-Rezensionen als datierte Auswahl. Mario steht zuerst, Harun Polat zuletzt. Die Texte stehen direkt in der Startseite; für ihre Anzeige werden keine Google-Zugangsdaten oder APIs benötigt.
+Die Website zeigt aktuell 18 Google-Rezensionen als datierte Auswahl (letzter Abgleich mit dem Unternehmensprofil: 06.12.2026). Mario steht zuerst, Harun Polat zuletzt. Die Texte stehen direkt in der Startseite; für ihre Anzeige werden keine Google-Zugangsdaten oder APIs benötigt.
 
 ## 2. Rezensionen vorbereiten
 
@@ -27,9 +27,9 @@ Danach diese beiden Stellen in derselben Datei anpassen:
 - `reviewsCount`: die Anzahl der tatsächlich auf der Website gezeigten Karten. Die Formulierung „ausgewählte Google-Rezensionen“ beibehalten; sie bezeichnet nicht die Gesamtzahl auf Google.
 - `reviewsStatus`: den Stand erst nach dem tatsächlichen Abgleich aktualisieren. Die Kennzeichnung „Manuell übertragen“ beibehalten.
 
-Der große Sternbalken `reviewsStars` bezieht sich derzeit auf die 13 gezeigten Fünf-Sterne-Rezensionen. Sobald die Auswahl andere Sternebewertungen enthält, auch diesen Balken und seine Beschreibung anpassen oder den zusammenfassenden Balken entfernen; die Sterne jeder einzelnen Karte bleiben erhalten. Keinen ungeprüften Google-Gesamtdurchschnitt eintragen.
+Der große Sternbalken `reviewsStars` bezieht sich derzeit auf die 18 gezeigten Fünf-Sterne-Rezensionen. Sobald die Auswahl andere Sternebewertungen enthält, auch diesen Balken und seine Beschreibung anpassen oder den zusammenfassenden Balken entfernen; die Sterne jeder einzelnen Karte bleiben erhalten. Keinen ungeprüften Google-Gesamtdurchschnitt eintragen.
 
-Der Link `reviewsGoogleLink` führt derzeit zu einer Google-Maps-Suche nach Thermofis Hanau. Sobald der bestätigte Teilen-Link des richtigen Unternehmensprofils vorliegt, diesen dort einsetzen.
+Der Link `reviewsGoogleLink` führt seit 06.12.2026 auf den bestätigten Teilen-Link des Unternehmensprofils (https://share.google/fqZyDHqovycRotDBQ). Neue Rezensionen vor den Karten ohne Text einfügen, damit Karten mit Text vorne bleiben.
 
 ## 4. Zahlen, Daten und Fakten prüfen
 
