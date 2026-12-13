@@ -29,7 +29,7 @@ Danach diese beiden Stellen in derselben Datei anpassen:
 
 Der große Sternbalken `reviewsStars` bezieht sich derzeit auf die 18 gezeigten Fünf-Sterne-Rezensionen. Sobald die Auswahl andere Sternebewertungen enthält, auch diesen Balken und seine Beschreibung anpassen oder den zusammenfassenden Balken entfernen; die Sterne jeder einzelnen Karte bleiben erhalten. Keinen ungeprüften Google-Gesamtdurchschnitt eintragen.
 
-Der Link `reviewsGoogleLink` führt seit 06.12.2026 auf den bestätigten Teilen-Link des Unternehmensprofils (https://share.google/fqZyDHqovycRotDBQ). Neue Rezensionen vor den Karten ohne Text einfügen, damit Karten mit Text vorne bleiben.
+Der Link `reviewsGoogleLink` führt seit 06.12.2026 auf den Teilen-Link des Unternehmensprofils (https://share.google/fqZyDHqovycRotDBQ). Neue Rezensionen vor den Karten ohne Text (K.Z, Valdrin Shabani) einfügen, damit Karten mit Text vorne bleiben; Haruns Karte bleibt zuletzt.
 
 ## 4. Zahlen, Daten und Fakten prüfen
 

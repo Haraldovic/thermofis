@@ -1,0 +1,9 @@
+/* Only review content refinements; the original site layout and colours stay intact. */
+.reviews-header__count + .reviews-header__count { margin-top: .6rem; }
+a.reviews-header__count { display: inline-block; margin-top: .65rem; color: white; text-underline-offset: .2em; }
+.review-card__meta { min-width: 0; }
+.review-card__meta strong, .review-card__text { overflow-wrap: anywhere; }
+.review-card__text { white-space: pre-line; }
+.review-card__text em { opacity: .8; }
+.reviews-track:focus-visible { outline: 2px solid white; outline-offset: 5px; }
+.reviews-next[hidden] { display: none; }
