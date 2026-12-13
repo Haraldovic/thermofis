@@ -139,3 +139,44 @@
     content: ''; position: absolute; inset: 0; background: rgba(4,24,42,.32); pointer-events: none;
   }
 }
+
+/* ---------- Bewertungen: eigener heller Abschnitt, kompakt, klar getrennt vom dunklen „Ablauf“ ---------- */
+.reviews-section { background: #EDF1F5 !important; padding: 4.5rem 0; border-bottom: 1px solid #DCE3EA; }
+.reviews-header {
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
+  gap: .4rem 1rem; margin-bottom: 2rem;
+}
+.reviews-header__eyebrow { flex-basis: 100%; justify-content: center; color: var(--red); margin-bottom: .35rem; font-weight: 600; }
+.reviews-header__stars { font-size: 1.35rem; letter-spacing: 2px; margin: 0; line-height: 1; }
+.reviews-header__count { margin: 0; color: var(--gray-600); font-size: .95rem; }
+.reviews-header__count strong { color: var(--navy); }
+#reviewsStatus, #reviewsGoogleLink { margin: 0; padding-left: 1rem; border-left: 1px solid #C9D2DC; line-height: 1.2; }
+#reviewsGoogleLink { color: var(--navy); font-weight: 600; text-decoration: underline; text-underline-offset: .2em; }
+#reviewsGoogleLink:hover { color: var(--red); }
+.review-card {
+  background: #fff; border: 1px solid #DCE3EA; border-radius: 6px;
+  padding: 1.35rem 1.4rem;
+}
+.review-card:hover { background: #fff; border-color: #BFCAD6; }
+.review-card__header { margin-bottom: .6rem; }
+.review-card__meta strong { color: var(--navy); }
+.review-card__meta small { color: var(--gray-600); }
+.review-card__g { opacity: 1; }
+.review-card__stars { margin-bottom: .5rem; }
+.review-card__text { color: #3A4350; font-size: .92rem; line-height: 1.55; }
+.reviews-track { gap: 1rem; }
+.reviews-section .reviews-track:focus-visible { outline: 2px solid var(--navy); outline-offset: 5px; }
+.reviews-next { background: #fff; border: 1px solid #BFCAD6; color: var(--navy); box-shadow: 0 1px 4px rgba(6,57,99,.12); }
+.reviews-next:hover { background: var(--navy); border-color: var(--navy); color: #fff; }
+@media (max-width: 768px) {
+  .reviews-section { padding: 3.25rem 0; }
+  .reviews-header { flex-direction: column; gap: .3rem; margin-bottom: 1.5rem; }
+  #reviewsStatus, #reviewsGoogleLink { padding-left: 0; border-left: 0; }
+  .review-card { flex: 0 0 84%; }
+}
+
+/* ---------- Footer-Logo: Negativ-Version für den dunklen Footer (scharf, ohne Leerrand) ---------- */
+.brand-logo--footer { height: 60px; width: auto; max-width: none; opacity: 1; }
+@media (max-width: 768px) { .brand-logo--footer { height: 64px; max-width: none; } }
+@media (max-width: 768px) { .reviews-track { align-items: flex-start; } }   /* Karten so hoch wie ihr Text */
+.footer h5 { text-transform: none; letter-spacing: 0; font-size: .95rem; }

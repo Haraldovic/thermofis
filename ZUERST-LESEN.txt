@@ -7,7 +7,7 @@ Neu
   KI-Design-Effekte heraus: Farbverläufe und rote Lichtflecken, Pastell-Farbwolken in den Seitenköpfen,
   Glas-Unschärfe, Pillen-Etiketten, grüner Status-Punkt, sehr runde Ecken (jetzt 4–10 px),
   große weiche Schatten, pulsierender Notdienst-Button, Einblend-Animationen, Anheben beim Darüberfahren,
-  Versalien mit Sperrung bei den kleinen Überschriften.
+  Versalien mit Sperrung bei den kleinen Überschriften und den Footer-Überschriften.
   Zurück zum alten Aussehen: die eine <link>-Zeile in den Seiten oder die Datei entfernen.
 - Startseite, Leistungsraster: echte Projektfotos statt KI-Bilder (Etiketten „KI-generiert“ entfallen),
   Notdienst-Kachel als rote Fläche. „Über Thermofis“: Foto Fußbodenheizung statt Schild-Grafik.
@@ -16,6 +16,11 @@ Neu
 - Leistungen: echte Fotos statt Farbverlauf-Kästen mit Strich-Icons.
 - Wärmepumpe, Heizungsbau, Heizung modernisieren: roter „30 %“-Kasten → passendes Projektfoto
   mit rotem Förder-Schild (gleicher Text „30% – Grundförderung KfW 458 …“).
+- Startseite, Bewertungen: eigener heller Abschnitt (vorher gleiches Dunkelblau wie „Ablauf“ → wirkte wie ein Block),
+  weniger Abstand, Kopfzeile kompakt, weiße Karten. Handy: Karte fast volle Breite, nächste schaut an,
+  Kartenhöhe nach eigenem Text (kein leerer Weißraum).
+- Footer (alle Seiten): eigene Logo-Datei thermofis-logo-footer.png – Negativ-Version für den dunklen Grund
+  (Schriftzug weiß/rot, Flamme mit weißer Kontur wie auf dem T-Shirt), ohne Leerrand, scharf.
 - Unterseiten-Kopf: Brotkrumen-Navigation („Start › …“) war weiß auf weiß – jetzt lesbar.
 - Themen-Seiten: Kennzahlen im Kopf weiß statt Rot auf Dunkelblau (besser lesbar).
 
